@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jonathan Rodríguez · Portafolio Programación V · UNACHI</title>
+<meta name="description" content="Portafolio de Jonathan Rodríguez: laboratorios, código Java y pruebas Postman de Programación V, UNACHI 2026-II.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="nav"><a class="brand" href="#top">J<b>R</b></a>
+<nav><a href="#proyectos">Código y pantallas</a><a href="#postman">Postman</a><a href="#labs">Laboratorios</a><a href="#contacto">Contacto</a></nav></header>
+
+<section class="hero" id="top">
+ <div class="hero-t">
+  <p class="kick">Programación V · UNACHI · 2026-II</p>
+  <h1>Jonathan<br>Rodríguez</h1>
+  <p class="lead">Aquí no solo ves el código: lo tocas y aparece la pantalla real de cómo corre. Cuatro proyectos en Java, una API probada con Postman y nueve informes de laboratorio en PDF.</p>
+  <div class="stats"><div><b>9</b>laboratorios</div><div><b>4</b>proyectos Java</div><div><b>9</b>peticiones Postman reales</div></div>
+  <a class="btn" href="#proyectos">Ver el código funcionando</a>
+ </div>
+ <div class="win hero-w"><div class="bar"><i></i><i></i><i></i><span>consola · java Main</span></div><pre id="heroTerm" class="term"></pre></div>
+</section>
+
+<section id="proyectos">
+ <h2>Código y pantalla real</h2>
+ <p class="sec">Elige un proyecto, abre sus archivos y pulsa <b>Ejecutar</b>. La salida que ves es la que produjo el programa al correrlo con Java 21.</p>
+ <div class="tabs" id="projTabs"></div>
+ <p class="pdesc" id="projDesc"></p>
+ <div class="ide">
+  <aside id="files"></aside>
+  <div class="code"><div class="bar"><i></i><i></i><i></i><span id="fname"></span></div><pre id="codeView"></pre></div>
+  <div class="screen"><div class="bar"><i></i><i></i><i></i><span>pantalla de ejecución</span></div>
+   <div class="runbar" id="runbar"></div><pre class="term" id="screenOut"></pre><iframe id="mvcFrame" title="Pantalla del proyecto MVC" hidden></iframe></div>
+ </div>
+</section>
+
+<section id="postman">
+ <h2>Pruebas en Postman</h2>
+ <p class="sec">Colección de la API ReservasLabAPI ejecutada contra el servidor real. Selecciona una petición y pulsa <b>Send</b>.</p>
+ <div class="pm">
+  <aside><div class="pmh">ReservasLabAPI</div><div id="pmList"></div></aside>
+  <div class="pmmain">
+   <div class="urlbar"><span class="meth" id="pmMeth"></span><code id="pmUrl"></code><button id="pmSend">Send</button></div>
+   <div class="ptabs" id="reqTabs"><button class="on" data-t="body">Body</button><button data-t="headers">Headers</button></div>
+   <pre class="pane" id="reqPane"></pre>
+   <div class="resh"><span>Response</span><span id="pmStat" class="stat"></span><span id="pmTime"></span></div>
+   <div class="ptabs" id="resTabs"><button class="on" data-t="body">Body</button><button data-t="headers">Headers</button></div>
+   <pre class="pane resp" id="resPane">Pulsa Send para enviar la petición.</pre>
+  </div>
+ </div>
+ <h3>Laboratorio 9 · API Tienda Estudiantil</h3>
+ <p class="sec">Resultado del Collection Runner documentado en el informe: <b>29 peticiones · 78 aserciones · 75 aprobadas · 3 fallidas</b>, y los 3 fallos corresponden a los hallazgos del servidor. Abajo, una muestra de las peticiones del informe.</p>
+ <div class="tw"><table id="t9"><thead><tr><th>Método</th><th>Ruta</th><th>Esperado</th><th>Obtenido</th><th>Resultado</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="labs">
+ <h2>Laboratorios</h2>
+ <p class="sec">Cada informe en PDF, con sus páginas y capturas. Toca una tarjeta para abrirlo.</p>
+ <div class="grid" id="labGrid"></div>
+</section>
+
+<footer id="contacto"><b>Jonathan Rodríguez</b> · Licenciatura en Gestión de Tecnología de Información · Universidad Autónoma de Chiriquí · Prof. Alexis Flores Franco</footer>
+
+<div class="modal" id="modal" hidden><div class="mbox"><button class="x" id="mx" aria-label="Cerrar">×</button><h3 id="mt"></h3><p id="md"></p><a class="btn" id="mdl" target="_blank">Abrir / descargar PDF</a><div class="pages" id="mp"></div></div></div>
+<div class="modal" id="lb" hidden><img id="lbi" alt=""></div>
+<script src="data.js"></script><script src="screens.js"></script><script src="app.js"></script>
+</body></html>

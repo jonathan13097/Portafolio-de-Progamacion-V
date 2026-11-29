@@ -1,0 +1,3 @@
+PORTAFOLIO - JONATHAN RODRIGUEZ (Programacion V, UNACHI 2026-II)
+Abre index.html con doble clic (Chrome, Edge o Firefox). No necesita instalar nada.
+Para publicarlo gratis: sube esta carpeta a un repositorio de GitHub y activa GitHub Pages.
